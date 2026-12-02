@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars and edit the values.
+# Do not commit terraform.tfvars to GitHub.
+
+aws_region       = "ap-south-1"
+availability_zone = "ap-south-1a"
+project_name     = "cloud-lab"
+environment      = "learning"
+
+# Replace with your own public IP /32 before applying.
+admin_cidr       = "203.0.113.10/32"
+
+# Create this EC2 key pair in the same AWS region before applying.
+key_pair_name    = "YOUR_EXISTING_KEY_PAIR_NAME"
